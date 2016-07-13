@@ -1,0 +1,66 @@
+# Building & Running
+## Dependencies
++ Qt 4.8.x
++ MinGW 4.2 - Gcc 4.8
++ TerraME 1.6
+
+Download link 
++ [[MediaFire (QT + QTCreator + MinGW )|http://www.mediafire.com/download/vcw4bbn2eaamq3i/qtenv.7z]]
++ [[TerraME 1.6|https://github.com/TerraME/terrame/releases]]
+
+## Building the environment  
+### Windows
+First of all, install TerraME 1.6. Make sure that the path variable is configured and that it works fine. For more information on TerraMe please refer to [[TerraME Wiki| https://github.com/TerraME/terrame/wiki]]
+
+To use QT and MinGW unzip all the files in any folder.  
+Open your terminal or cmd sheel. Go to the folder 4.8.6 (Qt folder), and run the command "configure".   
+You should see a screen asking if you want to use the Open Source or Enterprise version of Qt, choose Open Source.  
+If instead of this screen you see a screen containing options for the command configure, it means that QT could not figure out which operational system you are using. To solve it, just run :   
+
+configure -platform <Your platform>  
+ 
+win32-g++   
+win32-msv(Year)  
+
+This will create all necessary files to make Qt4 work.
+Qt is now ready to be used.
+
+Open QtCreator and configure a QtKit, refer to QT documentation to configure the [[QtKit| http://doc.qt.io/qtcreator/creator-targets.html  ]]
+
+Remember to configure the gcc compiler and the qt version using the ones inside the folder that you downloaded. 
+
+###Linux
+First of all, install qt4
+
++  Debian Based
+
+
+`sudo apt-get install libqt4-dev`
+
+
++ Arch Based
+
+
+`pacman -Sy qt4`
+
+## Running
+## Via Source Code
+### Windows
++ Download the source code from master branch.  
++ Open Qt Creator and import the code.
++ Use the QtKit that you configured to run the code.
+
+
+## Standalone
+### Windows
+
+
++ In the releases tab you may find a standalone version
++ Download and open the exe file (Windows)
+
+
+### Linux
++ Download the source code from master branch. 
++ Go to code src folder and type `qmake`
++ Now, `sudo make install`
++ You should be able to find DengueME in your programs.
