@@ -1,5 +1,5 @@
 * [[DengueME]] 
-  * [[What is this? | what-is-this]]
+  * [[What is? | what-is]]
   * [[How to install? | how-to-install]]
   * [[How to use? | how-to-use]]
     * [[Example: SIR Basic Model | ex-sirbasicmodel]]
