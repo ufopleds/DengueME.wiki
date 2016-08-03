@@ -1,8 +1,9 @@
 # Building & Running
 ## Dependencies
-+ Qt 4.8.x
-+ MinGW 4.2 - Gcc 4.8
-+ TerraME 1.6
++ Qt 4.8.x. [Download Link](https://download.qt.io/archive/qt/4.8/4.8.4/)
++ MinGW 4.2 - Gcc 4.8. [Download Link](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/rubenvb/gcc-4.8-release/)
++ TerraME 1.6 [TerraMe]()
++ If you are using windows, it will be easier if you download the following folder, it contains the right MinGW, QtCreator and Qt4.8. [Download Link](http://www.mediafire.com/download/vcw4bbn2eaamq3i/qtenv.7z)
 
 Download link 
 + [[MediaFire (QT + QTCreator + MinGW )|http://www.mediafire.com/download/vcw4bbn2eaamq3i/qtenv.7z]]
