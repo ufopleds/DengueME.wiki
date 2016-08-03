@@ -29,6 +29,9 @@ Open QtCreator and configure a QtKit, refer to QT documentation to configure the
 
 Remember to configure the gcc compiler and the qt version using the ones inside the folder that you downloaded. 
 
+To compile your project, we advise you to set the release path pointing to the Debug folder(QtCreator project configurations). Inside of the Debug folder you can find a folder called Models, this folder is necessary, so you can have access to all models that already work.
+
+If you desire to point another release path, please transfer the models folder to this folder.
 ###Linux
 First of all, install qt4
 
