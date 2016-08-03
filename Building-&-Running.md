@@ -47,12 +47,6 @@ Install qt4 and you are good to go
 `pacman -Sy qt4`
 
 ## Running
-## Via Source Code
-### Windows
-+ Download the source code from master branch.  
-+ Open Qt Creator and import the code.
-+ Use the QtKit that you configured to run the code.
-
 
 ## Standalone
 ### Windows
@@ -68,3 +62,11 @@ Install qt4 and you are good to go
 + Go to code src folder and type `qmake -qt4`
 + Now, `sudo make install`
 + You should be able to find DengueME in your programs.
+## Via Source Code
+### Windows
++ Download the source code from master branch.  
++ Open Qt Creator and import the code.
++ Use the QtKit that you configured to run the code.
+
+
+
