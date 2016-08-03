@@ -14,7 +14,7 @@ To run the source code of DengueME, follow this steps:
    If you choose to do so, once you downloaded it, unzip the folder and using your cmd or terminal, run `configure -plataform win32-g++` inside of Qt4.8 folder. This should install Qt4.8 in your computer.
 
 2. Now that you have all the dependencies, clone the repository or download the source code.
-3. Open QTCreator, import the entire project.
+3. Open QTCreator, import the entire project by importing `Dengueme.pro` file.
 
 
 4. Qt will ask you to configure a [[QtKit| http://doc.qt.io/qtcreator/creator-targets.html  ]], the QT version should be Qt4.8 and the compiler GCC 4. If you downloaded the folder containing them, just configure the paths to their folder. If you download it separated, find it on your system and point the path to them.
