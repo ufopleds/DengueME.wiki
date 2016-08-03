@@ -17,7 +17,7 @@ If you want DengueME installed on your Linux, you must follow some steps:
 2. Download DengueME source code: [Source Code Zip](https://github.com/ufopleds/DengueME/archive/master.zip)
 3. Move DengueME zip folder to your Documents.
 4. Unzip the folder using your terminal. `unzip DengueME-master.zip`
-5. Move to the src folder `cd ~/DenguME-master/source/src`
+5. Move to the src folder `cd ~/DengueME-master/source/src`
 6. Run `qmake -qt4`
 7. Run `sudo make install`
 8. DengueME will be in your programs.
