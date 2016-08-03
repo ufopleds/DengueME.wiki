@@ -1,8 +1,11 @@
 * [[Home]] 
+* [[What is this|What is this]]
+* [[Build & Run|Build & Run]]
+ * [[How to Install|How to Install]]
+ * [[How to Use|How to Use]]
+ * [[How to Build(Source Code)|How to Build]]
 
-* [[How to Install|How to Install]]
 
-* [[How to Use]]
-  * [[Sir Basic Model Example|Sir Basic Model Example]]
+* [[How to Contribute|How to Contribute]]
+* [[About|About]]
 
-* [[Building & Running|Building & Running]]
