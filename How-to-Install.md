@@ -1,7 +1,7 @@
 ### Windows
 
 + Download the ZIP file corresponding to the last version available at the release page (https://github.com/ufopleds/DengueME/releases).
-+ Extract (unzip) the file into a directory in your disk (e.g. c:\ or d:\)
++ Extract (unzip) the file into a directory in your disk (e.g. C:\ or D:\)
 + Open the `dengueme.exe` file (Windows)
 
 ### Linux
