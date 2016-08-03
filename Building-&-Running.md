@@ -62,6 +62,7 @@ Install qt4 and you are good to go
 + Go to code src folder and type `qmake -qt4`
 + Now, `sudo make install`
 + You should be able to find DengueME in your programs.
+
 ## Via Source Code
 ### Windows
 + Download the source code from master branch.  
