@@ -1,4 +1,4 @@
-**DengueME**is developed through a partnership between LEDS/UFOP, TerraLAB/UFOP, Fiocruz and INPE.
+**DengueME** is developed through a partnership between LEDS/UFOP, TerraLAB/UFOP, Fiocruz and INPE.
 
 This software is distributed under **BSD -2 Clause** open source license.
 
