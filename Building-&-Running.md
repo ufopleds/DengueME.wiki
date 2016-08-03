@@ -33,7 +33,7 @@ To compile your project, we advise you to set the release path pointing to the D
 
 If you desire to point another release path, please transfer the models folder to this folder.
 ###Linux
-First of all, install qt4
+Install qt4 and you are good to go
 
 +  Debian Based
 
