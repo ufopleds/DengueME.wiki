@@ -1,12 +1,12 @@
 ### Windows
 
-+ In the releases tab you may find a standalone version
-+ Download and open the `dengueme.exe` file (Windows)
++ Download the ZIP file corresponding to the last version available at the release page (https://github.com/ufopleds/DengueME/releases).
++ Extract (unzip) the file into a directory in your disk (e.g. c:\ or d:\)
++ Open the `dengueme.exe` file (Windows)
 
 ### Linux
 
 If you want DengueME installed on your Linux, you must follow some steps:
-
 
 1. Install qt4. 
    + To install qt4, open your terminal and type one of the following commands:
