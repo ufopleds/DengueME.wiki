@@ -19,7 +19,7 @@ To run the source code of DengueME, follow this steps:
 
 4. Qt will ask you to configure a [[QtKit| http://doc.qt.io/qtcreator/creator-targets.html  ]], the QT version should be Qt4.8 and the compiler GCC 4. If you downloaded the folder containing them, just configure the paths to their folder. If you download it separated, find it on your system and point the path to them.
 
-  ![QtKit](http://imgur.com/a/9lm3s)
+  ![QtKit](http://imgur.com/gallery/9lm3s)
   ![QtKit 2](http://imgur.com/a/Mf7B6)
 5. Once you created the QtKit, go to the project tab on QtCreator and see where QtCreator is creating the build folder.
 
