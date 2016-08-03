@@ -64,7 +64,7 @@ Install qt4 and you are good to go
 
 ### Linux
 + Download the source code from master branch. 
-+ Move the zip folder to Documents and unzip all its contents 'unzip DengueME-master.zip'
-+ Go to code src folder and type `qmake`
++ Move the zip folder to Documents and unzip all its contents `unzip DengueME-master.zip`
++ Go to code src folder and type `qmake -qt4`
 + Now, `sudo make install`
 + You should be able to find DengueME in your programs.
