@@ -1,10 +1,13 @@
-### Windows
+## Requirements 
+* **TerraME 1.6**: DengueME requires the installation of TerraME platform to run models. Please visit <http://www.terrame.org> for further information about TerraME, and for install instructions see <https://github.com/TerraME/terrame/wiki>.
+
+## Windows
 
 + Download the ZIP file corresponding to the last version available at the release page (https://github.com/ufopleds/DengueME/releases).
 + Extract (unzip) the file into a directory in your disk (e.g. C:\ or D:\).
 + Open the `dengueme.exe` file.
 
-### Linux
+## Linux
 
 If you want DengueME installed on your Linux, you must follow some steps:
 
