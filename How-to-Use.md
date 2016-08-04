@@ -1,12 +1,26 @@
 Here the basic instructions about DengueME usage are provided. You will learn how to use DengueME to create new projects, build and run what-if scenarios from models of its library.
 
-## Visual Development Environment (VDE) overview
+## DengueME Visual Development Environment (VDE) overview
 
-An overview of DengueME Visual Development Environment is presented below. In the Project Explorer view you can see the projects and models available in your working space directory. The parameters of models can be set in the Model Editor view, and the Console View presents the outputs from model's execution (simulation).
+An overview of DengueME Visual Development Environment is presented below. In the Project Explorer view you can see the projects and models available in your workspace directory. The parameters of models can be set in the Model Editor view, and the Console View presents the outputs from model's execution (simulation).
 
 ![DengueME VDE overview](https://github.com/ufopleds/DengueME/blob/master/images/dengueme_vde_interface_design_v1.png)
 
-# Main Features
+It is important to understand some basic concepts before using DengueME VDE. 
+* WORKSPACE is the directory (folder) where all your projects and models will be saved.
+* PROJECT is a folder inside your _workspace_ where your models (what-if scenarios) will be saved.
+* MODEL is a representation of a spatio-temporal dynamics related to dengue (e.g. disease transmission, vector ecology). Models were previously developed by project collaborators and are available in DengueME library. Each model has its own assumptions, capabilities and limitations.
+* SCENARIO is an specific configuration of a model, describing a particular situation for which the model will be executed.
+
+### Using DengueME VDE
+
+The usage process to build what-if scenarios is illustrated below. Before everything, you must create a new project (folder), or use existing one. The first step is to create a new scenario (model) from models available in the library. Then, the scenario is designed by setting the model's parameters. Thereby, the scenario can be simulated (execution of the model) and the results visualized. This process can happen interactively, as needed, and finally the final results can be analyzed and reported.
+
+![DengueME VDE usage process](https://github.com/ufopleds/DengueME/blob/master/images/dengueme_process_v1.png)
+ 
+The main features of VDE are available throught the main menu and toolbar. Using them you can create new projects, models and scenarios. 
+
+### Main Features
 ![Dashboard](http://i.imgur.com/sjK23Xi.png)
 
 1 Basic menu toolbar. 
