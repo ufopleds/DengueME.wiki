@@ -1,7 +1,7 @@
 To run the source code of DengueME, follow this steps:
 
 
-**OBS**:Its is important to notice that the version of each dependencie **must** be followed. DengueME will not behavior correctly or even build if you use different versions of each of the dependencies.
+**OBS**: It is important to notice that the version of each dependencie **must** be followed. DengueME will not behavior correctly or even build if you use different versions of each of the dependencies.
 
 1. Install all Dependencies:
   + Qt 4.8.x. [Download Link](https://download.qt.io/archive/qt/4.8/4.8.4/)
