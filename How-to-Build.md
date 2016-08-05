@@ -1,6 +1,8 @@
 To run the source code of DengueME, follow this steps:
 
 
+**OBS**:Its is important to notice that the version of each dependencie **must** be followed. DengueME will not behavior correctly or even build if you use different versions of each of the dependencies.
+
 1. Install all Dependencies:
   + Qt 4.8.x. [Download Link](https://download.qt.io/archive/qt/4.8/4.8.4/)
   + MinGW 4.2 - Gcc 4.8. [Download Link](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/rubenvb/gcc-4.8-release/)
