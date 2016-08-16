@@ -15,7 +15,7 @@
 
 **5** The sir_basic_model can be found inside the category "transmission" 
 
- ![Transmission](http://i.imgur.com/huPdqsc.png)
+ ![Transmission](http://i.imgur.com/v15f8VW.png)
 
 **6** Select your project and a name to your model
 
