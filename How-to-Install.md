@@ -14,9 +14,12 @@ If you want DengueME installed on your Linux, you must follow some steps:
 1. Install qt4. 
    + To install qt4, open your terminal and type one of the following commands:
       +  Debian Based:
-
 `sudo apt-get install build-essential libgl1-mesa-dev`
-`sudo apt-get install libqt4-dev`
+
+
+        `sudo apt-get install libqt4-dev`
+
+
       + Arch Based:
 `pacman -Sy qt4`
 2. Download the DengueME source code (zip/tar.gz) corresponding to the last version available at the release page (https://github.com/ufopleds/DengueME/releases).
