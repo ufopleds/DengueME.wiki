@@ -4,7 +4,7 @@ To run the source code of DengueME, follow this steps:
 **OBS**: It is important to notice that the version of each dependencie **must** be followed. DengueME will not behavior correctly or even build if you use different versions of each of the dependencies.
 
 1. Install all Dependencies:
-  + Qt 5.7.x  + QtCreator.. [Download Link](https://www.qt.io/qt5-7/)  
+  + Qt 5.7.x  + QtCreator. [Download Link](https://www.qt.io/qt5-7/)  
   + TerraME 1.6 [Download Link](https://github.com/TerraME/terrame/releases)
 
 
