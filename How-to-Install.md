@@ -17,7 +17,7 @@ If you want DengueME installed on your Linux, you must follow some steps:
 
       `sudo apt-get install build-essential libgl1-mesa-dev`
 
-       `sudo apt-get install libqt5-dev`
+       `sudo apt-get install qt5-dev`
 
       + Arch Based:
 
