@@ -12,7 +12,7 @@
 If you want DengueME installed on your Linux, you must follow some steps:
 
 1. Install qt5. 
-   + To install qt4, open your terminal and type one of the following commands:
+   + To install qt5, open your terminal and type one of the following commands (Or you may go to qt website and see their tutorial, http://doc.qt.io/qt-5/linux.html):
       +  Debian Based:
 
       `sudo apt-get install build-essential libgl1-mesa-dev`
