@@ -4,3 +4,4 @@ If you want to join our community of DengueME and TerraME developers, please con
 * sharing models, papers and reports using or citing DengueME / TerraME;
 * helping in the software development;
 * financially supporting the project.
+* translating the interface. In its actual state, DengueME supports English and Portuguese. If you want to contribute translating the interface to any other language, please contact us so we can guide you in how to do it. Its easier than it looks, but we do not have any knowledge in other languages besides English and Portuguese.
