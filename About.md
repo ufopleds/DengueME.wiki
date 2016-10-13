@@ -5,6 +5,8 @@ DengueME is currently developed by researchers and students from many institutio
 ## Software License
 
 This software is distributed under **BSD -2 Clause** open source license.
+
+
 Icons: [Icon 8](https://icons8.com)
 
 ## Website
