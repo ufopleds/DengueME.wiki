@@ -23,7 +23,7 @@
 
  ![DashLoaded](http://i.imgur.com/vnbrcaH.png)
 
-**8** After you configured the parameters in the way that you wanted. Click on output(Down right) and run or in the play button to start the simulation.
+**8** After you configured the parameters in the way that you wanted. Click on the play button to start the simulation.
 
 ![Run](http://i.imgur.com/6LlTOnj.png)
   
