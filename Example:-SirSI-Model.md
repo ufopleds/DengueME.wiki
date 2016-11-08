@@ -15,13 +15,13 @@
 
 **5** The sirsi_basic_model can be found inside the category "transmission" 
 
- ![Transmission](http://imgur.com/caXiEZE)
+ ![Transmission](http://i.imgur.com/XnT1JNl.png)
 
 **6** Select your project and a name to your model
 
 **7** Now you see the dashboard and the model. At the left you can see all your models and projects, more than one project can be open, multiple models can be created in each project. At the right you see the model parameters.
 
- ![DashLoaded](http://imgur.com/vnbrcaH)
+ ![DashLoaded](http://i.imgur.com/vnbrcaH.png)
 
 **8** After you configured the parameters in the way that you wanted. Click on output(Down right) and run or in the play button to start the simulation.
 
