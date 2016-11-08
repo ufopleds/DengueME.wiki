@@ -1,4 +1,8 @@
 #SIRSI Model
+Background Information:
+
+The SirSI is an extension of the SIR models that includes the vector population. The chart containing tree lines is related to humans and the chart containing two lines is related to Dengue vector.
+
 **1** Open dengueme tool, you should see a workspace window to begin with. Select your workspace.
 
   ![Workspace](http://i.imgur.com/xk6z4qN.png)
