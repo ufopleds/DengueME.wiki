@@ -1,4 +1,8 @@
 #Sir Basic Model
+Background Information:
+
+An SIR model is an epidemiological model that computes the theoretical number of people infected with a contagious illness in a closed population over time.(http://mathworld.wolfram.com/SIRModel.html)
+
 **1** Open dengueme tool, you should see a workspace window to begin with. Select your workspace.
 
   ![Workspace](http://i.imgur.com/xk6z4qN.png)
