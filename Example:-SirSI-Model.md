@@ -25,8 +25,8 @@
 
 **8** After you configured the parameters in the way that you wanted. Click on output(Down right) and run or in the play button to start the simulation.
 
-![Run](http://i.imgur.com/LdyfZoq.png)
+![Run](http://i.imgur.com/6LlTOnj.png)
   
 **9** A chart should appear. Here you can see the results of your model. To change the parameters of your model just close the chart and start from **7** 
 
-   ![Chart](http://i.imgur.com/m0BOskk.png)
+   ![Chart](http://i.imgur.com/h4IGBFM.png)
