@@ -27,6 +27,6 @@
 
 ![Run](http://i.imgur.com/LdyfZoq.png)
   
-**9** A chart should open. Here you can see the results of your model. To change the parameters of your model just close the chart and start from **7** 
+**9** A chart should appear. Here you can see the results of your model. To change the parameters of your model just close the chart and start from **7** 
 
    ![Chart](http://i.imgur.com/m0BOskk.png)
