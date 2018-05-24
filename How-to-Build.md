@@ -19,5 +19,7 @@ To run the source code of DengueME, follow this steps:
 
   ![BuildPath](http://i.imgur.com/o5KJHoM.png)
 6. Now, move the Models folder to the build folder.
+
+
 7. The program should work normally.
 
